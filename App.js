@@ -44,9 +44,3 @@ async function apiCall(city) {
 searchBtn.addEventListener("click", () => {
   apiCall(searchInput.value);
 });
-
-searchInput.addEventListener("keydown", (e) => {
-  if (e.key == "Enter") {
-    apiCall(searchInput.value);
-  }
-});
